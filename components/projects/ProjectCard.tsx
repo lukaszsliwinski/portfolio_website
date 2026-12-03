@@ -49,7 +49,7 @@ export default function ProjectCard({
         <Laptop screenSrc={screenSrc} />
         <div className="mx-2 flex justify-center gap-2">
           <ButtonAnchor href={codeLink} label="Code" icon={faCode} />
-          <ButtonAnchor href={liveLink} label="Link" icon={faLink} />
+          {codeLink !== liveLink && <ButtonAnchor href={liveLink} label="Link" icon={faLink} />}
         </div>
       </div>
 

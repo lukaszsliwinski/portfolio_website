@@ -2,6 +2,13 @@
 
 Portfolio frontend developera z prezentacją projektów i asystentem opartym na Google Gemini. Czat odpowiada na pytania o doświadczenie, umiejętności i realizacje autora, korzystając z lokalnej bazy wiedzy Markdown.
 
+
+**[www..portfolio.lukaszsliwinski.pl](https://www.portfolio.lukaszsliwinski.pl)**
+
+![Screenshot of the website landing section](app/opengraph-image.jpg)
+
+
+
 ## Funkcje
 
 - Odpowiedzi strumieniowe w języku pytania, z pogrubieniami i listami.

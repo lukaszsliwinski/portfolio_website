@@ -8,9 +8,15 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Łukasz Śliwiński | Portfolio",
-  description:
-    "Explore my professional frontend developer portfolio, projects, and experience. Chat with my interactive AI assistant built on Next.js 16.",
+  metadataBase: new URL("https://portfolio.lukaszsliwinski.pl"),
+  title: "Łukasz Śliwiński | Frontend Developer Portfolio",
+  description: "Professional frontend developer portfolio, projects, and experience. Chat with interactive AI assistant built on Next.js 16.",
+  openGraph: {
+    url: "/",
+    siteName: "Łukasz Śliwiński | Frontend Developer Portfolio",
+    locale: "en_US",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

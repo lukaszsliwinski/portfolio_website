@@ -9,7 +9,7 @@ const knowledgeFiles = [
   "profile.md",
   "experience.md",
   "skills.md",
-  "projects.md",
+  "personal-projects.md",
   "interests.md",
   "recruiter-faq.md",
 ];

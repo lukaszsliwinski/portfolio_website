@@ -15,5 +15,8 @@ B2 (wyższy średnio zaawansowany). Na co dzień mogę pracować po angielsku: d
 ## Czy pracujesz zdalnie?
 Jestem otwarty na pracę zdalną i hybrydową.
 
+## Dlaczego szukasz nowej pracy?
+O powodach zmiany pracy wolę porozmawiać osobiście. Zapraszam do kontaktu, żeby umówić rozmowę!
+
 ## Co z dostępnością, oczekiwaniami finansowymi i rodzajem umowy?
 Wolę omówić dostępność, oczekiwania i szczegóły umowy bezpośrednio podczas spotkania lub rozmowy. Zapraszam do kontaktu, żeby umówić rozmowę!

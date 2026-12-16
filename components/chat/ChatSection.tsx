@@ -156,7 +156,7 @@ export default function ChatSection({
           />
         </Reveal>
         <Reveal className="flex max-w-xl flex-1 flex-col gap-6">
-          <SectionHeader main="Portfolio Assistant" />
+          <SectionHeader main="Portfolio AI Assistant" />
           <p>{CHAT_TEXT}</p>
           <Reveal className="flex items-start gap-3 rounded-md border border-app-main/30 bg-app-main/10 px-4 py-3 text-xs text-app-foreground">
             <p className="text-left">

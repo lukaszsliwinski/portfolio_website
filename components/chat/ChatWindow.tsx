@@ -41,7 +41,7 @@ export default function ChatWindow({
     >
       <div className="flex items-center gap-3 border-b border-app-mid-dark p-4">
         <AssistantAvatar showStatus />
-        <h3 className="font-semibold">Portfolio Assistant</h3>
+        <h3 className="font-semibold">Portfolio AI Assistant</h3>
       </div>
 
       <div

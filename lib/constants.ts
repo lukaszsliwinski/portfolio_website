@@ -27,7 +27,7 @@ export const DEFAULT_WELCOME_MESSAGE = {
   id: "welcome-msg",
   role: "assistant" as const,
   content:
-    "Hi! I'm an AI assistant answering on Łukasz's behalf. Ask me about how I work, what I'm learning, my projects or how I use AI day to day.\n\nWhat would you like to know?",
+    "Hi! I'm an AI assistant on Łukasz's portfolio. Ask me how he works, what he's learning, about his projects or how he uses AI day to day.\n\nWhat would you like to know?",
 };
 
 export const CHAT_TEXT =
@@ -37,10 +37,12 @@ export const CHAT_PRIVACY_NOTE =
   "Conversations are stored for 90 days and processed by Google Gemini, and Google may use them to improve its services. Please don't share personal data.";
 
 export const SUGGESTED_QUESTIONS = [
-  "What do you bring to a frontend team?",
-  "Tell me about a project of your choice.",
-  "What are you learning right now?",
-  "How do you use AI in your daily work?",
+  "What projects has Łukasz worked on professionally?",
+  "Tell me about one of his personal projects.",
+  "What does Łukasz bring to a frontend team?",
+  "What is he learning right now?",
+  "How does he use AI in his daily work?",
+  "How did his engineering background shape him as a developer?",
 ];
 
 export const PROJECTS = [

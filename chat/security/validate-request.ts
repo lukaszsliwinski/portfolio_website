@@ -41,6 +41,12 @@ export function validateChatRequest(body: unknown): ValidationResult {
     );
   }
 
+  // A history ending with an assistant message would let the client write
+  // the start of the model's reply.
+  if (messages[messages.length - 1].role !== "user") {
+    return fail("The last message must come from the user.");
+  }
+
   // Assistant messages also come from the client and get their own limit.
   for (const message of messages) {
     const maxLength =

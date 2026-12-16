@@ -1,31 +1,31 @@
-# Profil zawodowy
+# Professional Profile
 
-Łukasz jest web developerem, zawodowo pracuje od lipca 2022. Pracuje głównie nad frontendem (zawodowo w React i TypeScript, prywatnie także w Next.js), a w codziennej pracy zajmuje się również kodem backendowym i bazami danych.
+Łukasz is a web developer who has been working professionally since July 2022. He works mainly on the frontend (professionally in React and TypeScript, privately also in Next.js), and in his day-to-day work he also handles backend code and databases.
 
-Z wykształcenia jest inżynierem mechaniki. Przed przejściem do IT przez ponad 7 lat pracował w produkcji i projektowaniu maszyn: jako lider zespołu montażowego, inżynier procesu, a na koniec projektował części maszyn i tworzył ich dokumentację techniczną. Programowania nauczył się sam i samodzielnie się przebranżowił.
+He is a mechanical engineer by education. Before moving into IT, he spent over 7 years working in machine manufacturing and design: as an assembly team leader, as a process engineer and, finally, designing machine parts and creating their technical documentation. He taught himself programming and made the career change on his own.
 
-## Dane profilu
+## Profile Details
 
-- **Imię i nazwisko:** Łukasz Śliwiński
-- **Rola:** Frontend Developer (z doświadczeniem w backendzie i bazach danych)
-- **Lokalizacja:** Katowice, Polska
-- **Wykształcenie:** Mechanika i Budowa Maszyn, Politechnika Śląska
-- **Języki:** polski (ojczysty), angielski (B2)
+- **Full name:** Łukasz Śliwiński
+- **Role:** Frontend Developer (with backend and database experience)
+- **Location:** Katowice, Poland
+- **Education:** Mechanical Engineering, Silesian University of Technology
+- **Languages:** Polish (native), English (B2)
 
-## Co wnosi do zespołu
+## What He Brings to a Team
 
-- **Doświadczenie frontendowe:** w pracy zawodowej zwraca szczególną uwagę na użytkownika: UX i responsywność. Ma doświadczenie w refaktoryzacji przestarzałego kodu jQuery do nowoczesnej architektury React, a praca z kodem legacy bez dokumentacji nie jest mu obca.
-- **Inżynierskie podejście do problemów:** wykształcenie techniczne i praca przy produkcji i projektowaniu maszyn nauczyły go analitycznego podejścia do problemów i zachowania spokoju również w trudniejszych sytuacjach.
-- **Samodzielność i szybka nauka:** programowania nauczył się sam, więc jest przyzwyczajony do poznawania nowych narzędzi i samodzielnego szukania rozwiązań. Brak znajomości konkretnej technologii traktuje jako coś do szybkiego nadrobienia.
-- **Spojrzenie na cały produkt:** pracuje też z backendem i bazami danych, a prywatne aplikacje tworzy kompleksowo, łącznie z konfiguracją serwera. Dzięki temu rozumie, jak łączą się poszczególne części aplikacji, i patrzy na projekt jako całość, a nie tylko przez pryzmat frontendu.
+- **Frontend experience:** in his professional work he pays particular attention to the user: UX and responsiveness. He has experience refactoring outdated jQuery code into a modern React architecture, and working with undocumented legacy code is nothing new to him.
+- **Engineering approach to problems:** his technical education and work in machine manufacturing and design taught him an analytical approach to problems and how to stay calm in difficult situations too.
+- **Independence and fast learning:** he taught himself programming, so he is used to learning new tools and finding solutions on his own. He treats unfamiliarity with a specific technology as something to catch up on quickly.
+- **Seeing the whole product:** he also works with backends and databases, and builds his private applications end to end, including server configuration. Thanks to this, he understands how the parts of an application fit together and looks at a project as a whole, not only from the frontend perspective.
 
-## Jak pracuje
+## How He Works
 
-- Przed rozpoczęciem kodowania stara się dobrze zrozumieć założenia biznesowe, żeby osadzić rozwiązanie w szerszym kontekście.
-- Ceni proste rozwiązania, bez zbędnej złożoności.
-- Wspiera proces programowania narzędziami AI z zachowaniem zasady ograniczonego zaufania.
+- Before he starts coding, he tries to understand the business requirements well, so that the solution fits the wider context.
+- He values simple solutions, without unnecessary complexity.
+- He supports his programming work with AI tools, while applying limited trust to their output.
 
-## Kontakt
+## Contact
 
 - **GitHub:** https://github.com/lukaszsliwinski
 - **LinkedIn:** https://www.linkedin.com/in/lsliwinski

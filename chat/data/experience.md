@@ -1,116 +1,116 @@
-# Doświadczenie zawodowe w IT
+# Professional Experience in IT
 
-Łukasz pracuje zawodowo jako programista od lipca 2022.
+Łukasz has been working professionally as a programmer since July 2022.
 
 ## Frontend Developer | Ecco Rail
-*lipiec 2022 – obecnie*
+*July 2022 – present*
 
-### Firma i rola Łukasza
-- Ecco Rail to kolejowy przewoźnik towarowy działający w Polsce i innych krajach Europy.
-- Firma ma dwa systemy wewnętrzne: główny system klasy ERP oraz aplikację dla maszynistów.
-- Łukasz jest jedynym frontend developerem w czteroosobowym zespole IT, obok backend developera, project managera i DevOps engineera. Odpowiada za frontend obu systemów.
-- Projektuje architekturę frontendu i prowadzi frontend nowych modułów od koncepcji przez implementację do wersji produkcyjnej.
-- Na bieżąco utrzymuje i rozwija oba systemy: poprawia błędy i dodaje nowe funkcje na podstawie zgłoszeń użytkowników. Projekty opisane niżej częściowo prowadził równolegle.
-- Rozwój systemu ERP polega na stopniowej cyfryzacji kolejnych procesów w firmie, które wcześniej były prowadzone w arkuszach Excela lub na papierze. Dzięki temu dane z różnych działów są w jednym miejscu, co ułatwia szybki dostęp do nich i analizę w skali całej firmy, a nie tylko jednego działu. Każdy moduł powstaje we współpracy z pracownikami danego działu: od omówienia ich dotychczasowej pracy, przez testy na rzeczywistych danych, po poprawki na podstawie ich uwag.
-- Wykonuje też proste zadania backendowe (dopisanie funkcji, wystawienie API) oraz zapytania do bazy danych (PHP / MySQL).
+### The Company and Łukasz's Role
+- Ecco Rail is a rail freight operator working in Poland and other European countries.
+- The company has two internal systems: a main ERP system and an app for train drivers.
+- Łukasz is the only frontend developer in a four-person IT team, alongside a backend developer, a project manager and a DevOps engineer. He is responsible for the frontend of both systems.
+- He designs the frontend architecture and leads the frontend of new modules from concept through implementation to production.
+- He maintains and develops both systems on an ongoing basis: he fixes bugs and adds new features based on user reports. He worked on some of the projects described below in parallel.
+- Developing the ERP system means gradually digitalizing more of the company's processes, which used to be run in Excel spreadsheets or on paper. As a result, data from different departments is in one place, which makes it quick to access and allows analysis across the whole company, not just a single department. Each module is built together with the employees of the department concerned: from discussing how they have worked so far, through testing on real data, to adjustments based on their feedback.
+- He also handles simple backend tasks (adding functions, exposing APIs) and database queries (PHP / MySQL).
 
-### Wewnętrzny system klasy ERP
-- **Co to jest:** system używany przez pracowników i kadrę zarządzającą do obsługi procesów w całej firmie. Obejmuje m.in.: realizację przewozów na zlecenie klientów, dziennik dyspozytorski, planowanie i rozliczanie pracy maszynistów, utrzymanie techniczne taboru, warsztaty kolejowe, kadry i BHP oraz magazyn odzieży pracowniczej i wyposażenia maszynistów.
-- **Technologie:**
-  - frontend: nowsze części systemu w TypeScript i React, starsze w JavaScript, jQuery i Bootstrap,
+### Internal ERP System
+- **What it is:** a system used by employees and management to run processes across the whole company. Among other things, it covers: carrying out freight transport ordered by clients, the dispatcher's log, planning and settling train drivers' work, rolling stock maintenance, railway workshops, HR and occupational health and safety, and a warehouse for workwear and train driver equipment.
+- **Technologies:**
+  - frontend: newer parts of the system in TypeScript and React, older parts in JavaScript, jQuery and Bootstrap,
   - backend: PHP, Laravel, MySQL.
-- Poniżej opisane są moduły, przy których Łukasz pracował od samego początku.
+- The modules described below are ones Łukasz worked on from the very beginning.
 
-#### Projekt: Moduł utrzymania technicznego taboru
-- **W skrócie:** zbudował cały frontend modułu, do którego dział utrzymania technicznego taboru przeniósł z arkuszy Excela i papieru swoją codzienną pracę: dokumentację techniczną, przeglądy, usterki, ewidencję wagonów oraz lokomotyw i przygotowywanie raportów do corocznych kontroli zewnętrznych.
-- **Czas trwania:** ponad dwa lata.
-- **Co zrobił:** odpowiadał za cały frontend modułu. Najważniejsze elementy:
-  - przygotował dashboardy oraz dziesiątki tabel odwzorowujących dotychczasowe arkusze Excela, z formularzami do wprowadzania danych,
-  - zbudował obsługę usterek, śledzenie przebiegów lokomotyw oraz planowanie i ewidencję przeglądów okresowych,
-  - stworzył kartę wagonu: osobny minimoduł z pełną dokumentacją, specyfikacją i historią wagonu,
-  - zbudował zarządzanie stanem wagonów (przeznaczenie do jazdy, przeglądu lub naprawy), ich lokalizacją oraz przypisaniem do składu i lokomotywy,
-  - zbudował dokumentację lokomotyw, w której każda lokomotywa działa jak mały magazyn komponentów mechanicznych, elektrycznych i pneumatycznych, a każdy komponent ma własną dokumentację i historię, m.in. tego, gdzie się znajdował,
-  - przygotował generatory dokumentów PDF tworzonych na podstawie danych z systemu, np. dokumentacji technicznej po naprawie wagonu lub lokomotywy.
-- **Wyzwania:** skala i złożoność modułu: dziesiątki powiązanych ze sobą widoków i rozbudowany model danych, jak lokomotywy z komponentami i historią każdego z nich. Przy takiej skali trudno było na etapie założeń przewidzieć wszystko: przez kolejne miesiące dochodziły nowe wymagania, co kilka razy wymusiło zmianę koncepcji.
-- **Czego się nauczył:** to był jego pierwszy i zarazem największy projekt w pierwszej pracy jako programista. Nauczył go specyfiki pracy nad projektami programistycznymi na każdym etapie: od architektury, przez development, po testy i wdrożenie.
+#### Project: Rolling Stock Maintenance Module
+- **In short:** he built the entire frontend of the module to which the rolling stock maintenance department moved its daily work from Excel spreadsheets and paper: technical documentation, inspections, defects, wagon and locomotive records, and the preparation of reports for annual external audits.
+- **Duration:** over two years.
+- **What he did:** he was responsible for the entire frontend of the module. The key elements:
+  - he prepared dashboards and dozens of tables replicating the previous Excel spreadsheets, with forms for entering data,
+  - he built defect handling, locomotive mileage tracking, and the planning and recording of periodic inspections,
+  - he created the wagon record card: a separate mini-module with the full documentation, specification and history of a wagon,
+  - he built wagon status management (assignment to service, inspection or repair), wagon location tracking, and assignment to a train and locomotive,
+  - he built the locomotive documentation, in which each locomotive works like a small warehouse of mechanical, electrical and pneumatic components, and each component has its own documentation and history, including where it has been located,
+  - he prepared generators of PDF documents created from system data, e.g. technical documentation after a wagon or locomotive repair.
+- **Challenges:** the scale and complexity of the module: dozens of interconnected views and an extensive data model, such as locomotives with components and the history of each of them. At that scale it was hard to foresee everything at the requirements stage: new requirements kept arriving over the following months, which forced a change of concept several times.
+- **What he learned:** it was his first and also his largest project in his first job as a programmer. It taught him what working on software projects involves at every stage: from architecture, through development, to testing and deployment.
 
-#### Projekt: Moduł raportowy dla zarządu
-- **W skrócie:** zbudował frontend modułu raportowego, który zbiera dane ze wszystkich modułów systemu ERP i przedstawia je zarządowi w predefiniowanych tabelach, wykresach i heatmapach, z filtrami do zawężania danych i zakresu dat.
-- **Czas trwania:** około pół roku.
-- **Co zrobił:**
-  - zaprojektował predefiniowane widoki raportów oraz filtry do pokazywania i ukrywania części danych i zawężania zakresu dat,
-  - przygotował prezentację danych: tabele, heatmapy, podsumowania i wykresy, do których intensywnie korzystał z biblioteki Chart.js,
-  - wspierał backend developera w części obliczeniowej: dostarczał obliczenia i wzory potrzebne do wyciągnięcia z danych informacji, których potrzebował zarząd.
-- **Wyzwania:** najwięcej pracy wymagało przemyślenie widoków i filtrów tak, żeby zarząd mógł w nich uzyskać każde zestawienie danych, jakiego w danej chwili potrzebuje.
-- **Czego się nauczył:** ten moduł nauczył go pracy z danymi: ich analizy i prezentacji.
+#### Project: Management Reporting Module
+- **In short:** he built the frontend of the reporting module, which collects data from all modules of the ERP system and presents it to management in predefined tables, charts and heatmaps, with filters for narrowing down the data and the date range.
+- **Duration:** about half a year.
+- **What he did:**
+  - he designed predefined report views and filters for showing and hiding parts of the data and narrowing the date range,
+  - he prepared the data presentation: tables, heatmaps, summaries and charts, for which he made extensive use of the Chart.js library,
+  - he supported the backend developer with the calculations: he provided the calculations and formulas needed to extract the information management needed from the data.
+- **Challenges:** the most work went into thinking through the views and filters so that management could get any data breakdown they needed at a given moment.
+- **What he learned:** this module taught him how to work with data: how to analyze and present it.
 
-#### Projekt: Moduł kadrowy
-- **W skrócie:** zbudował frontend modułu kadrowego z bazą pracowników (dane, stanowiska, szkolenia, uprawnienia) i systemem powiadomień o zbliżających się terminach, takich jak ważność szkoleń, koniec umowy czy badania okresowe.
-- **Czas trwania:** około pół roku.
-- **Co zrobił:**
-  - przygotował prezentację danych pracowników w tabelach,
-  - zbudował system powiadomień o zbliżających się terminach: końcu ważności szkoleń, końcu umowy, badaniach okresowych itp.
-- **Wyzwania:** jak najwierniejsze odtworzenie dotychczasowego sposobu pracy w Excelu, do którego użytkownicy byli przyzwyczajeni.
+#### Project: HR Module
+- **In short:** he built the frontend of the HR module, with an employee database (personal data, positions, training, qualifications) and a notification system for upcoming deadlines, such as training validity, contract end dates or periodic medical examinations.
+- **Duration:** about half a year.
+- **What he did:**
+  - he prepared the presentation of employee data in tables,
+  - he built the notification system for upcoming deadlines: training expiry, contract end dates, periodic medical examinations, etc.
+- **Challenges:** recreating, as faithfully as possible, the existing way of working in Excel that users were used to.
 
-#### Projekt: Moduł magazynowy (ubrania robocze i wyposażenie maszynistów)
-- **W skrócie:** zbudował frontend modułu magazynowego, zintegrowanego z aplikacją dla maszynistów (potwierdzanie odbioru wyposażenia) oraz z API InPost (dostawa wyposażenia do wybranego paczkomatu).
-- **Czas trwania:** około roku.
-- **Co zrobił:** odpowiadał za frontend modułu:
-  - przygotował typową obsługę magazynu: ewidencję odzieży i wyposażenia, stany magazynowe, wydawanie pracownikom i przyjmowanie dostaw,
-  - obsłużył dwie integracje, które wyróżniają ten moduł:
-    - integracja między oboma systemami firmy: wydanie wyposażenia jest rejestrowane w systemie ERP, a maszynista potwierdza jego odbiór w aplikacji PWA. Oba systemy korzystają ze wspólnej bazy danych,
-    - integracja z API InPost: pracownik może wybrać paczkomat, do którego zostanie dostarczone jego wyposażenie.
+#### Project: Warehouse Module (Workwear and Train Driver Equipment)
+- **In short:** he built the frontend of the warehouse module, integrated with the train driver app (confirming receipt of equipment) and with the InPost API (delivering equipment to a chosen parcel locker).
+- **Duration:** about a year.
+- **What he did:** he was responsible for the frontend of the module:
+  - he prepared the typical warehouse features: records of workwear and equipment, stock levels, issuing items to employees and receiving deliveries,
+  - he implemented the two integrations that set this module apart:
+    - integration between the company's two systems: issuing equipment is recorded in the ERP system, and the train driver confirms receipt in the PWA app. Both systems use a shared database,
+    - integration with the InPost API: an employee can choose the parcel locker to which their equipment will be delivered.
 
-### Aplikacja PWA dla maszynistów
-- **Co to jest:** aplikacja mobilna dla maszynistów (React PWA), którą Łukasz rozwija i utrzymuje. Maszyniści używają jej w codziennej pracy do:
-  - pobierania rozkładów jazdy i odbierania komunikatów na szlaku,
-  - zgłaszania usterek wykrytych w wagonach i lokomotywach, które trafiają do modułu utrzymania technicznego taboru w systemie ERP,
-  - potwierdzania odbioru odzieży i wyposażenia wydanego w module magazynowym systemu ERP,
-  - podglądu grafiku pracy i składania wniosków urlopowych.
-- **Technologie:**
+### PWA App for Train Drivers
+- **What it is:** a mobile app for train drivers (React PWA), which Łukasz develops and maintains. Train drivers use it in their daily work to:
+  - download timetables and receive en-route notices,
+  - report defects found in wagons and locomotives, which go to the rolling stock maintenance module in the ERP system,
+  - confirm receipt of workwear and equipment issued in the warehouse module of the ERP system,
+  - view their work schedule and submit leave requests.
+- **Technologies:**
   - frontend: TypeScript, React 18, Tailwind CSS 4,
   - backend: PHP, Laravel.
 
-#### Projekt: Migracja z jQuery do React
-- **W skrócie:** przeprowadził migrację aplikacji dla maszynistów z monolitu jQuery/PHP do architektury, w której frontend w React komunikuje się z backendem przez REST API.
-- **Czas trwania:** około półtora roku.
-- **Cel migracji:** unowocześnienie aplikacji, poprawa wydajności i oddzielenie frontendu od backendu.
-- **Co zrobił:** przepisał frontend aplikacji na React. REST API zaprojektował backend developer, a wykonanie części endpointów zlecił Łukaszowi. Po migracji backend obsługuje już tylko połączenie z bazą danych i z modułami wspólnymi z systemem ERP.
-- **Wyzwania:** praca z kodem legacy bez dokumentacji.
-- **Czego się nauczył:** przeprowadzania całego procesu migracji aplikacji do nowszych technologii.
+#### Project: Migration from jQuery to React
+- **In short:** he migrated the train driver app from a jQuery/PHP monolith to an architecture in which a React frontend communicates with the backend through a REST API.
+- **Duration:** about a year and a half.
+- **Migration goal:** modernizing the app, improving performance and separating the frontend from the backend.
+- **What he did:** he rewrote the app's frontend in React. The REST API was designed by the backend developer, who assigned part of the endpoints to Łukasz. After the migration, the backend only handles the connection to the database and to the modules shared with the ERP system.
+- **Challenges:** working with undocumented legacy code.
+- **What he learned:** how to carry out the whole process of migrating an application to newer technologies.
 
-#### Projekt: Integracja z API PKP PLK
-- **W skrócie:** zbudował frontend integracji aplikacji dla maszynistów z zewnętrznym API PKP PLK: odbiór rozkładów jazdy i komunikatów na szlaku oraz przesyłanie potwierdzeń ich odbioru z powrotem do PKP PLK.
-- **Czas trwania:** około pół roku.
-- **Wyzwania:** przygotowanie aplikacji na błędy zwracane przez zewnętrzne API, na które zespół nie ma wpływu.
-- **Czego się nauczył:** największą lekcją z tego projektu była praca z zewnętrznym API.
+#### Project: PKP PLK API Integration
+- **In short:** he built the frontend of the train driver app's integration with the external PKP PLK API: receiving timetables and en-route notices, and sending confirmations of their receipt back to PKP PLK.
+- **Duration:** about half a year.
+- **Challenges:** preparing the app for errors returned by an external API that the team has no control over.
+- **What he learned:** the biggest lesson from this project was working with an external API.
 
-# Doświadczenie przed IT
+# Experience Before IT
 
-Przed przejściem do IT Łukasz przez ponad 7 lat pracował w produkcji i projektowaniu maszyn.
+Before moving into IT, Łukasz spent over 7 years working in machine manufacturing and design.
 
-## Specjalista ds. dokumentacji | Biuro Badawczo-Wdrożeniowe sp. z o.o. (Nikelman Group)
-*luty 2020 – czerwiec 2022*
-- W praktyce realizował zlecenia konstruktorskie: projektował zespoły mechaniczne i części maszyn oraz tworzył ich dokumentację techniczną.
-- Wychwytywał błędy konstrukcyjne na produkcji i wprowadzał poprawki.
-- Prowadził obieg dokumentacji projektu w procesie produkcji i kontrolował jej jakość.
+## Documentation Specialist | Biuro Badawczo-Wdrożeniowe sp. z o.o. (Nikelman Group)
+*February 2020 – June 2022*
+- In practice, he carried out design orders: he designed mechanical assemblies and machine parts and created their technical documentation.
+- He caught design errors on the production floor and introduced corrections.
+- He managed the flow of project documentation in the production process and checked its quality.
 
-## Inżynier procesu | 3DGence
-*grudzień 2017 – grudzień 2019*
-- Opracował proces produkcyjny drukarek 3D i nadzorował jego przebieg.
-- Analizował i optymalizował proces produkcyjny pod kątem czasu, jakości, produktywności, bezpieczeństwa i kosztów.
-- Tworzył dokumentację produkcyjną: instrukcje, rysunki montażowe i karty technologiczne.
-- Wdrażał nowe projekty do produkcji.
-- Szkolił pracowników montażu.
+## Process Engineer | 3DGence
+*December 2017 – December 2019*
+- He developed the production process for 3D printers and supervised it.
+- He analyzed and optimized the production process in terms of time, quality, productivity, safety and costs.
+- He created production documentation: instructions, assembly drawings and process sheets.
+- He introduced new projects into production.
+- He trained assembly workers.
 
-## Lider zespołu montażowego | 3DGence
-*październik 2014 – listopad 2017*
-- Koordynował pracę zespołu montażowego.
-- Montował podzespoły mechaniczne i elektroniczne drukarek 3D.
-- Szkolił pracowników montażu.
+## Assembly Team Leader | 3DGence
+*October 2014 – November 2017*
+- He coordinated the work of the assembly team.
+- He assembled mechanical and electronic subassemblies of 3D printers.
+- He trained assembly workers.
 
-## Co z tego wynosi do IT
-- **Inżynierskie podejście do problemów:** wykształcenie techniczne i praca przy produkcji i projektowaniu maszyn nauczyły go analitycznego podejścia do problemów i zachowania spokoju również w trudniejszych sytuacjach.
-- **Rozumienie perspektywy działu technicznego:** gdy zespół IT omawia z działem technicznym założenia i procesy, Łukasz rozumie nie tylko punkt widzenia programisty, ale też perspektywę działu, bo sam przez lata pracował jako inżynier. Dzięki temu obu stronom łatwiej się porozumieć, a system lepiej odpowiada na rzeczywiste potrzeby działu.
-- **Statystyka ze studiów:** znajomość statystyki z politechniki ułatwiła mu pracę nad modułem raportowym dla zarządu, gdzie dostarczał obliczenia i wzory do analizy danych.
-- **Praca zespołowa:** jako lider zespołu montażowego koordynował pracę zespołu i szkolił nowych pracowników. Nauczyło go to pracy zespołowej, która w IT jest kluczowa.
+## What He Brings from It to IT
+- **Engineering approach to problems:** his technical education and work in machine manufacturing and design taught him an analytical approach to problems and how to stay calm in difficult situations too.
+- **Understanding the technical department's perspective:** when the IT team discusses requirements and processes with the technical department, Łukasz understands not only the programmer's point of view but also the department's, because he worked as an engineer himself for years. This makes it easier for both sides to communicate, and the system better meets the department's real needs.
+- **Statistics from university:** his knowledge of statistics from university made his work on the management reporting module easier, where he provided calculations and formulas for data analysis.
+- **Teamwork:** as an assembly team leader, he coordinated the team's work and trained new employees. This taught him teamwork, which is key in IT.

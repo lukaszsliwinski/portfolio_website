@@ -1,77 +1,77 @@
-# Projekty własne (poza pracą zawodową)
+# Personal Projects (Outside Professional Work)
 
-## Asystent AI portfolio (ta strona) – główny projekt pokazowy
-- **Co to jest:** asystent czatu w portfolio Łukasza, który odpowiada na pytania rekruterów na jego temat, wyłącznie na podstawie przygotowanych przez niego materiałów.
-- **Dlaczego go zbudował:**
-  - żeby połączyć doświadczenie zawodowe w web developmencie z zainteresowaniem tworzeniem narzędzi AI,
-  - żeby nauczyć się pracy z agentem kodowania AI przy projekcie tworzonym od podstaw oraz poznać ograniczenia i zagrożenia takiego sposobu pracy,
-  - żeby mieć projekt nie tyle trudny technicznie, co ciekawy, pokazowy i wpisujący się w bieżące trendy.
-- **Jak pracował z agentem AI:** większość kodu napisał agent. To była świadoma decyzja, bo Łukasz chciał sprawdzić możliwości tego typu narzędzia. Jego rolą było zlecanie agentowi zadań i weryfikowanie wyników.
-- **Czego się nauczył:**
-  - agent bardzo często proponował zbyt skomplikowane rozwiązania prostych zadań, więc trzeba pilnować, żeby kod pozostał prosty,
-  - pracą agenta dużo łatwiej zarządzać, zlecając więcej mniejszych zadań niż mniej dużych.
-- **Co powstało:** zbudował i wdrożył cały produkt sam, bez zespołu:
-  - frontend w Next.js, React, TypeScript i Tailwind CSS, z animacjami Motion i tłem w Three.js,
-  - integracja z Google Gemini po stronie serwera, z odpowiedziami przesyłanymi strumieniowo,
-  - walidacja żądań, limit wiadomości na adres IP i reguły w prompcie systemowym chroniące przed prompt injection,
-  - logi z automatycznym usuwaniem po 90 dniach oraz polityka prywatności,
-  - testy jednostkowe w Vitest,
-  - wdrożenie w Dockerze na własnym serwerze VPS, za Traefikiem z HTTPS.
-- **Kod:** https://github.com/lukaszsliwinski/portfolio_website
+## Portfolio AI Assistant (this website) – main showcase project
+- **What it is:** a chat assistant in Łukasz's portfolio that answers recruiters' questions about him, based solely on materials he prepared.
+- **Why he built it:**
+  - to combine his professional web development experience with his interest in building AI tools,
+  - to learn how to work with an AI coding agent on a project built from scratch, and to understand the limitations and risks of working this way,
+  - to have a project that is not so much technically difficult as interesting, presentable and in line with current trends.
+- **How he worked with the AI agent:** most of the code was written by the agent. This was a deliberate decision, because Łukasz wanted to test what this kind of tool can do. His role was to assign tasks to the agent and verify the results.
+- **What he learned:**
+  - the agent very often proposed overly complicated solutions to simple tasks, so you have to make sure the code stays simple,
+  - the agent's work is much easier to manage when you assign more small tasks rather than fewer large ones.
+- **What was built:** he built and deployed the entire product himself, without a team:
+  - a frontend in Next.js, React, TypeScript and Tailwind CSS, with Motion animations and a Three.js background,
+  - server-side integration with Google Gemini, with streamed responses,
+  - request validation, a per-IP message limit, and system prompt rules protecting against prompt injection,
+  - logs that are automatically deleted after 90 days, and a privacy policy,
+  - unit tests in Vitest,
+  - deployment with Docker on his own VPS, behind Traefik with HTTPS.
+- **Code:** https://github.com/lukaszsliwinski/portfolio_website
 
-## Strona muzyczna
-- **Co to jest:** oficjalna strona jego solowego projektu muzycznego.
-- **Co zrobił:** zbudował całą stronę samodzielnie, od początku do końca: od koncepcji, przez implementację i treści, po wdrożenie produkcyjne.
-  - interfejs bez bibliotek komponentów UI: linki w kształcie kostek gitarowych zbudowane w czystym CSS,
-  - przewijanie między sekcjami z własną animacją,
-  - główne treści oddzielone od komponentów i zebrane w jednym pliku, dzięki czemu łatwo je edytować,
-  - responsywność, m.in. osobne zdjęcie w tle na urządzeniach mobilnych.
-- **Technologie:**
-  - frontend: Next.js 16 (App Router, statyczny prerendering), React 19, TypeScript, Tailwind CSS 4 (motyw oparty na zmiennych CSS), Motion (animacja intro i animacje przy przewijaniu), osadzony odtwarzacz SoundCloud,
-  - wdrożenie: Docker (budowanie wieloetapowe, tryb standalone Next.js, kontener bez uprawnień roota) i Traefik (reverse proxy, certyfikat TLS, nagłówek HSTS).
-- **Kod:** https://github.com/lukaszsliwinski/music_website
-- **Strona:** https://lukaszsliwinski.pl
+## Music Website
+- **What it is:** the official website of his solo music project.
+- **What he did:** he built the entire website on his own, from start to finish: from concept, through implementation and content, to production deployment.
+  - an interface without UI component libraries: guitar pick-shaped links built in pure CSS,
+  - scrolling between sections with a custom animation,
+  - the main content separated from the components and gathered in a single file, which makes it easy to edit,
+  - responsiveness, including a separate background image on mobile devices.
+- **Technologies:**
+  - frontend: Next.js 16 (App Router, static prerendering), React 19, TypeScript, Tailwind CSS 4 (theme based on CSS variables), Motion (intro animation and scroll animations), an embedded SoundCloud player,
+  - deployment: Docker (multi-stage build, Next.js standalone mode, non-root container) and Traefik (reverse proxy, TLS certificate, HSTS header).
+- **Code:** https://github.com/lukaszsliwinski/music_website
+- **Website:** https://lukaszsliwinski.pl
 
-## Strona biura rachunkowego Podatnik
-- **Co to jest:** strona internetowa biura rachunkowego prowadzonego przez jego mamę.
-- **Co zrobił:** zbudował całą stronę samodzielnie, od początku do końca: od koncepcji, przez implementację, po wdrożenie produkcyjne.
-  - interfejs bez bibliotek komponentów UI: sekwencyjna animacja wejściowa, galeria zdjęć rozwijana po najechaniu kursorem i animowane liczniki zbudowane od podstaw,
-  - przygotowanie pod lokalne SEO: semantyczna struktura nagłówków, kanoniczny URL i wartości liczników obecne już w HTML renderowanym po stronie serwera,
-  - mapa Google ładowana dopiero po kliknięciu, żeby dane odwiedzających nie trafiały do Google bez ich zgody,
-  - pełna responsywność.
-- **Technologie:**
-  - frontend: Next.js 15 (Pages Router, statyczny prerendering), React 19, TypeScript, Tailwind CSS 4 (motyw oparty na zmiennych CSS), Motion (sekwencyjna animacja intro i animacje przy przewijaniu), Font Awesome, Google Maps Embed,
-  - wdrożenie: Docker (budowanie wieloetapowe, tryb standalone Next.js, kontener bez uprawnień roota) i Traefik (reverse proxy, certyfikat TLS, nagłówek HSTS).
-- **Kod:** https://github.com/lukaszsliwinski/podatnik_website
-- **Strona:** https://podatnik-chorzow.pl
+## Podatnik Accounting Office Website
+- **What it is:** the website of an accounting office run by his mother.
+- **What he did:** he built the entire website on his own, from start to finish: from concept, through implementation, to production deployment.
+  - an interface without UI component libraries: a sequential intro animation, a photo gallery that expands on hover, and animated counters, all built from scratch,
+  - preparation for local SEO: a semantic heading structure, a canonical URL, and counter values already present in the server-rendered HTML,
+  - a Google map that loads only after a click, so that visitor data does not reach Google without their consent,
+  - full responsiveness.
+- **Technologies:**
+  - frontend: Next.js 15 (Pages Router, static prerendering), React 19, TypeScript, Tailwind CSS 4 (theme based on CSS variables), Motion (sequential intro animation and scroll animations), Font Awesome, Google Maps Embed,
+  - deployment: Docker (multi-stage build, Next.js standalone mode, non-root container) and Traefik (reverse proxy, TLS certificate, HSTS header).
+- **Code:** https://github.com/lukaszsliwinski/podatnik_website
+- **Website:** https://podatnik-chorzow.pl
 
-## Strona ślubna
-- **Co to jest:** wielojęzyczna strona stworzona na ślub jego znajomych, ze szczegółami wydarzenia i praktycznymi informacjami o Polsce dla gości z zagranicy.
-- **Co zrobił:** zbudował całą stronę samodzielnie, od początku do końca: od koncepcji, przez implementację, po wdrożenie produkcyjne.
-  - oprawa wizualna spójna z drukowanymi zaproszeniami ślubnymi, interfejs bez bibliotek komponentów UI,
-  - strona w trzech językach: angielskim, niemieckim i polskim,
-  - animowane intro i odliczanie na żywo do ceremonii,
-  - mapa ładowana dopiero po kliknięciu, z myślą o prywatności odwiedzających.
-- **Wersja pokazowa:** strona pod linkiem różni się od oryginału, który przygotował dla pary młodej i na który goście trafiali przez kod QR z zaproszeń. W wersji pokazowej zmienił imiona i dane osobowe, a zdjęcia zastąpił przykładowymi z https://pixabay.com (licencja Pixabay Content License).
-- **Technologie:**
-  - frontend: Next.js 16 (App Router, statyczny prerendering każdej wersji językowej), React 19, TypeScript, next-intl (tłumaczenia z obsługą form liczby mnogiej), Tailwind CSS 4 (motyw oparty na zmiennych CSS), Motion (animacja intro i animacje przy przewijaniu), Google Maps Embed,
-  - wdrożenie: Docker (budowanie wieloetapowe, tryb standalone Next.js, kontener bez uprawnień roota) i Traefik (reverse proxy, certyfikat TLS, nagłówek HSTS).
-- **Kod:** https://github.com/lukaszsliwinski/wedding_website
-- **Strona:** https://wedding.lukaszsliwinski.pl
+## Wedding Website
+- **What it is:** a multilingual website created for his friends' wedding, with event details and practical information about Poland for guests from abroad.
+- **What he did:** he built the entire website on his own, from start to finish: from concept, through implementation, to production deployment.
+  - visual design consistent with the printed wedding invitations, an interface without UI component libraries,
+  - the website in three languages: English, German and Polish,
+  - an animated intro and a live countdown to the ceremony,
+  - a map that loads only after a click, with visitors' privacy in mind.
+- **Showcase version:** the website at the link differs from the original, which he prepared for the bride and groom and which guests reached via a QR code on the invitations. In the showcase version he changed the names and personal details, and replaced the photos with sample images from https://pixabay.com (Pixabay Content License).
+- **Technologies:**
+  - frontend: Next.js 16 (App Router, static prerendering of each language version), React 19, TypeScript, next-intl (translations with plural form support), Tailwind CSS 4 (theme based on CSS variables), Motion (intro animation and scroll animations), Google Maps Embed,
+  - deployment: Docker (multi-stage build, Next.js standalone mode, non-root container) and Traefik (reverse proxy, TLS certificate, HSTS header).
+- **Code:** https://github.com/lukaszsliwinski/wedding_website
+- **Website:** https://wedding.lukaszsliwinski.pl
 
 ## Market Predictor
-- **Co to jest:** badawczy projekt machine learning, w którym Łukasz sprawdza, czy na podstawie dziennych notowań SPY (S&P 500) i indeksu VIX da się przewidzieć, czy kolejna sesja będzie kontynuacją kierunku poprzedniej, czy jego odwróceniem. Model miał wspierać day trading.
-- **Co zrobił:**
-  - pobieranie danych z yfinance i ich przetwarzanie w pandas, NumPy i TA-Lib,
-  - zmiana celu predykcji ze wzrostu lub spadku na kontynuację lub odwrócenie ruchu, co poprawiło wyniki,
-  - wybór interwału dziennego zamiast godzinowego, bo krótsze interwały niosą więcej szumu,
-  - porównanie modeli: sieć CNN + LSTM w PyTorch miała za mało danych, żeby uzyskać przewagę, a LightGBM się przeuczał. Finalnie wybrał regresję logistyczną w scikit-learn, z doborem cech i regularyzacji na osobnym zbiorze walidacyjnym,
-  - ocena chronologiczna (trening, walidacja, backtest na ostatnich dwóch latach) w porównaniu ze stałą predykcją i strategią „always long”,
-  - walk-forward: cały proces powtórzony 8 razy na przesuwanych 12-letnich oknach czasowych.
-- **Uproszczenia:** model nie uwzględnia kosztów transakcyjnych ani luki na otwarciu.
-- **Wnioski:**
-  - krótszy okres danych poprawił wyniki, bo starsze wzorce mogą już nie obowiązywać na obecnym rynku,
-  - wyniki między oknami czasowymi nie były powtarzalne, ale model zyskywał przewagę w okresach dużej zmienności, zwłaszcza podczas krachów,
-  - ostatecznie model nie daje stabilnej przewagi nad strategią „always long”: przewaga jest niewielka i zależna od okresu, zbyt mała, żeby machine learning zastąpił klasyczny proces decyzyjny oparty na analizie technicznej i fundamentalnej.
-- **Technologie:** Python 3.12, Jupyter Notebook, yfinance, pandas, NumPy, TA-Lib, PyTorch, scikit-learn, LightGBM, matplotlib.
-- **Kod:** https://github.com/lukaszsliwinski/market_predictor
+- **What it is:** a machine learning research project in which Łukasz tests whether daily SPY (S&P 500) and VIX data can predict if the next session will continue the previous session's direction or reverse it. The model was meant to support day trading.
+- **What he did:**
+  - downloading data with yfinance and processing it in pandas, NumPy and TA-Lib,
+  - changing the prediction target from up or down to continuation or reversal of the move, which improved the results,
+  - choosing a daily interval instead of an hourly one, because shorter intervals carry more noise,
+  - comparing models: a CNN + LSTM network in PyTorch had too little data to gain an edge, and LightGBM overfitted. In the end he chose logistic regression in scikit-learn, with feature and regularization selection on a separate validation set,
+  - chronological evaluation (training, validation, a backtest on the last two years) compared with a constant prediction and an "always long" strategy,
+  - walk-forward: the whole process repeated 8 times on shifting 12-year time windows.
+- **Simplifications:** the model does not account for transaction costs or opening gaps.
+- **Conclusions:**
+  - a shorter data period improved the results, because older patterns may no longer hold in today's market,
+  - results were not consistent across time windows, but the model gained an edge in periods of high volatility, especially during crashes,
+  - ultimately, the model does not provide a stable edge over the "always long" strategy: the edge is small and period-dependent, too small for machine learning to replace a classic decision process based on technical and fundamental analysis.
+- **Technologies:** Python 3.12, Jupyter Notebook, yfinance, pandas, NumPy, TA-Lib, PyTorch, scikit-learn, LightGBM, matplotlib.
+- **Code:** https://github.com/lukaszsliwinski/market_predictor

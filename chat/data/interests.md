@@ -1,10 +1,10 @@
-# Zainteresowania
+# Interests
 
-## Zainteresowania zawodowe
-- **Analiza danych i machine learning:** obszar, którego Łukasz aktywnie uczy się w Pythonie, poza pracą w web developmencie.
-- **AI w tworzeniu oprogramowania:** zarówno korzystanie z narzędzi AI, żeby szybciej budować oprogramowanie, jak i tworzenie produktów opartych na modelach językowych, takich jak ten asystent.
+## Professional Interests
+- **Data analysis and machine learning:** an area Łukasz is actively learning in Python, outside his web development work.
+- **AI in software development:** both using AI tools to build software faster and building products based on language models, such as this assistant.
 
-## Zainteresowania prywatne
-- Gra na instrumentach (gitara, syntezator) oraz produkcja muzyki
-- Trekking górski
-- Gotowanie
+## Personal Interests
+- Playing instruments (guitar, synthesizer) and music production
+- Mountain trekking
+- Cooking

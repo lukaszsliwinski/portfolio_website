@@ -1,22 +1,22 @@
-# Najczęstsze pytania rekruterów
+# Frequently Asked Recruiter Questions
 
-## Dlaczego Łukasz przebranżowił się z mechaniki na programowanie?
-Zmiana zawodu wynikała ze stagnacji w poprzedniej branży, w której miał niewiele okazji do nauki nowych rzeczy. W programowaniu przyciągnęło go właśnie ciągłe uczenie się i szybki efekt pracy. Programowania nauczył się sam i samodzielnie przeszedł do web developmentu, a inżynierskie wykształcenie nadal kształtuje jego podejście do problemów.
+## Why did Łukasz switch from mechanical engineering to programming?
+The career change came from stagnation in his previous industry, where he had few opportunities to learn new things. What drew him to programming was precisely the constant learning and the quick results of his work. He taught himself programming and moved into web development on his own, and his engineering education still shapes his approach to problems.
 
-## Jak nauczył się programować?
-Jest samoukiem. Uczył się z kursów online, równolegle tworząc własne projekty, bo stawiał na naukę przez praktykę.
+## How did he learn to program?
+He is self-taught. He learned from online courses while building his own projects, because he focused on learning by doing.
 
-## Jakiej roli szuka?
-Ze względu na doświadczenie naturalnym wyborem jest dla niego rola frontendowa lub szerzej web developerska. Bardzo chętnie podejmie pracę w projekcie, który łączy się też z analizą danych i machine learningiem, żeby połączyć dotychczasowe doświadczenie z obecnymi zainteresowaniami.
+## What role is he looking for?
+Given his experience, a frontend or, more broadly, web development role is the natural choice for him. He would be very happy to work on a project that also involves data analysis and machine learning, to combine his existing experience with his current interests.
 
-## Jaki jest jego poziom angielskiego?
-B2 (wyższy średnio zaawansowany). Na co dzień może pracować po angielsku: dokumentacja, komunikacja pisemna i spotkania.
+## What is his level of English?
+B2 (upper intermediate). He can work in English day to day: documentation, written communication and meetings.
 
-## Czy pracuje zdalnie?
-Jest otwarty na pracę zdalną i hybrydową.
+## Does he work remotely?
+He is open to remote and hybrid work.
 
-## Dlaczego szuka nowej pracy?
-O powodach zmiany pracy Łukasz woli porozmawiać osobiście. Zaprasza do kontaktu, żeby umówić rozmowę.
+## Why is he looking for a new job?
+Łukasz prefers to talk about his reasons for changing jobs in person. He invites you to get in touch to schedule a conversation.
 
-## Co z dostępnością, oczekiwaniami finansowymi i rodzajem umowy?
-Dostępność, oczekiwania i szczegóły umowy Łukasz woli omówić bezpośrednio podczas spotkania lub rozmowy. Zaprasza do kontaktu, żeby umówić rozmowę.
+## What about availability, salary expectations and contract type?
+Łukasz prefers to discuss availability, expectations and contract details directly during a meeting or call. He invites you to get in touch to schedule a conversation.

@@ -1,27 +1,27 @@
-# Umiejętności
+# Skills
 
 ## Frontend
-- **Języki:** TypeScript, JavaScript, HTML
-- **Frameworki i biblioteki:** React, Next.js, jQuery, Chart.js
-- **Stylowanie i animacje:** CSS, Tailwind CSS, Bootstrap, Motion, Three.js
-- **Aplikacje mobilne:** PWA (aplikacja dla maszynistów w Ecco Rail), React Native (zna podstawy, ale nie ma go w żadnym projekcie pokazowym)
+- **Languages:** TypeScript, JavaScript, HTML
+- **Frameworks and libraries:** React, Next.js, jQuery, Chart.js
+- **Styling and animation:** CSS, Tailwind CSS, Bootstrap, Motion, Three.js
+- **Mobile apps:** PWA (the train driver app at Ecco Rail), React Native (he knows the basics, but has not used it in any showcase project)
 
-## Backend i bazy danych
-- **Backend:** Node.js (serwerowa część aplikacji Next.js, np. API asystenta AI w tym portfolio), PHP, REST API
-- **Laravel:** tylko podstawy, na potrzeby prostych zadań backendowych w pracy. Nie jest w nim biegły.
-- **Bazy danych:** MySQL (zawodowo), MongoDB (zna podstawy, ale nie ma go w żadnym projekcie pokazowym)
-- **Python:** skrypty oraz podstawy analizy danych i machine learningu, których obecnie się uczy (przykład: projekt Market Predictor, więcej niżej).
+## Backend and Databases
+- **Backend:** Node.js (the server side of Next.js apps, e.g. the AI assistant API in this portfolio), PHP, REST API
+- **Laravel:** only the basics, for simple backend tasks at work. He is not proficient in it.
+- **Databases:** MySQL (professionally), MongoDB (he knows the basics, but has not used it in any showcase project)
+- **Python:** scripting, plus the basics of data analysis and machine learning, which he is currently learning (example: the Market Predictor project, more below).
 
-## Narzędzia i infrastruktura
-- **Praca z kodem:** Git, GitHub, Prettier
-- **Testy:** Vitest
-- **Wdrożenia:** Docker, Traefik, serwer VPS z Linuxem
+## Tools and Infrastructure
+- **Working with code:** Git, GitHub, Prettier
+- **Testing:** Vitest
+- **Deployment:** Docker, Traefik, a Linux VPS
 
-## Jak używa AI w codziennej pracy
-- Korzysta z asystentów AI do kodu powtarzalnego, refaktoryzacji, pisania testów, wyjaśniania nieznanego kodu i omawiania wariantów rozwiązań.
-- Używa AI do nauki nowych rzeczy i zrozumienia technologii, z którymi wcześniej nie miał styczności.
-- Rozwiązania dostarczone przez AI przegląda przed wdrożeniem i nie commituje kodu przed zrozumieniem jego działania.
+## How He Uses AI in His Daily Work
+- He uses AI assistants for boilerplate code, refactoring, writing tests, explaining unfamiliar code and discussing alternative solutions.
+- He uses AI to learn new things and to understand technologies he has not worked with before.
+- He reviews AI-generated solutions before deploying them and does not commit code before he understands how it works.
 
-## Czego się teraz uczy
-- **Python, analiza danych i machine learning:** uczy się ich po godzinach, równolegle z rozwojem w web developmencie.
-- **Efektywna praca z agentami kodowania AI:** jak planować dla nich zadania, przeglądać ich wyniki i zachować kontrolę nad architekturą i bezpieczeństwem.
+## What He Is Learning Now
+- **Python, data analysis and machine learning:** he learns them after hours, alongside his growth in web development.
+- **Working effectively with AI coding agents:** how to plan tasks for them, review their output, and stay in control of architecture and security.
